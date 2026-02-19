@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Nine Interiors - Profile Viewer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #1a2847 0%, #2d4263 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 60px 50px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 42px;
+            color: #1a2847;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .tagline {
+            font-size: 18px;
+            color: #d4af37;
+            font-style: italic;
+            margin-bottom: 40px;
+        }
+
+        .description {
+            font-size: 16px;
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 40px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            padding: 16px 36px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: #1a2847;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #2d4263;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(26, 40, 71, 0.4);
+        }
+
+        .btn-secondary {
+            background: #d4af37;
+            color: #1a2847;
+        }
+
+        .btn-secondary:hover {
+            background: #e5c04a;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+        }
+
+        .features {
+            text-align: left;
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+        }
+
+        .features h2 {
+            font-size: 22px;
+            color: #1a2847;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .feature-list {
+            list-style: none;
+        }
+
+        .feature-list li {
+            padding: 12px 0;
+            padding-left: 35px;
+            position: relative;
+            color: #555;
+            font-size: 15px;
+        }
+
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #d4af37;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .instructions {
+            margin-top: 40px;
+            padding: 30px;
+            background: #fff9e6;
+            border-left: 4px solid #d4af37;
+            border-radius: 10px;
+            text-align: left;
+        }
+
+        .instructions h3 {
+            color: #1a2847;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .instructions ol {
+            margin-left: 20px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .instructions li {
+            margin: 10px 0;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 14px;
+            color: #999;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                padding: 40px 30px;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            .buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Cloud Nine Interiors</h1>
+            <p class="tagline">Company Profile 2024 - Fully Editable Version</p>
+            
+            <p class="description">
+                Your professional company profile is ready! This is a fully editable HTML version that you can customize and export to PDF. All text is editable, images can be replaced, and the design maintains your classic luxury aesthetic.
+            </p>
+
+            <div class="buttons">
+                <a href="cloud-nine-profile.html" class="btn btn-primary" target="_blank">
+                    📄 View Profile
+                </a>
+                <a href="README-PROFILE.md" class="btn btn-secondary" target="_blank">
+                    📖 Read Guide
+                </a>
+            </div>
+
+            <div class="features">
+                <h2>✨ What's Included</h2>
+                <ul class="feature-list">
+                    <li>18 pages of professionally designed content</li>
+                    <li>A4 Portrait format (210mm × 297mm) - print ready</li>
+                    <li>Fully editable text - change any content easily</li>
+                    <li>Replaceable image placeholders</li>
+                    <li>Classic luxury design - Navy blue & Gold colors</li>
+                    <li>Export to PDF with editable layers</li>
+                    <li>Clean, professional typography</li>
+                    <li>Consistent layout across all pages</li>
+                </ul>
+            </div>
+
+            <div class="instructions">
+                <h3>🚀 Quick Start Guide</h3>
+                <ol>
+                    <li><strong>View the Profile</strong>: Click "View Profile" above to see your company profile</li>
+                    <li><strong>Edit Content</strong>: Open <code>cloud-nine-profile.html</code> in any text editor (VS Code, Notepad++, etc.)</li>
+                    <li><strong>Replace Text</strong>: Search (Ctrl+F) for text you want to change and edit it</li>
+                    <li><strong>Add Images</strong>: Replace image placeholders with your actual project photos</li>
+                    <li><strong>Export to PDF</strong>:
+                        <ul style="margin-top: 10px;">
+                            <li>Open in Chrome/Edge browser</li>
+                            <li>Press Ctrl+P (Print)</li>
+                            <li>Select "Save as PDF"</li>
+                            <li>Choose A4 size, Portrait orientation</li>
+                            <li>Enable "Background graphics"</li>
+                            <li>Save!</li>
+                        </ul>
+                    </li>
+                </ol>
+            </div>
+
+            <div class="instructions" style="background: #e6f7ff; border-left-color: #1a2847;">
+                <h3>💡 Pro Tips</h3>
+                <ul style="list-style: disc; margin-left: 20px; color: #555;">
+                    <li>Read the complete guide in <code>README-PROFILE.md</code> for detailed instructions</li>
+                    <li>Always keep a backup before making major changes</li>
+                    <li>Test export to PDF early to ensure everything looks perfect</li>
+                    <li>Optimize your images before adding them (compress for faster loading)</li>
+                    <li>For Canva editing: Export each page as PNG and import to Canva</li>
+                </ul>
+            </div>
+
+            <div class="footer">
+                <p>Created for Cloud Nine Interiors | 2024</p>
+                <p>All content is editable and customizable</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
